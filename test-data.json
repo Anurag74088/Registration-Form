@@ -1,0 +1,14 @@
+{
+  "firstName": "Test",
+  "lastName": "User",
+  "fatherName": "Test Father",
+  "email": "test@example.com",
+  "password": "password123",
+  "mobile": "1234567890",
+  "dob": "1990-01-01",
+  "gender": "Male",
+  "currentAddress": "123 Test St",
+  "permanentAddress": "123 Test St",
+  "state": "Test State",
+  "country": "Test Country"
+}
